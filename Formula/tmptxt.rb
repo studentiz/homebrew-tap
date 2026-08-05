@@ -1,9 +1,9 @@
 class Tmptxt < Formula
   desc "Minimal auto-saving terminal scratchpad (Rust)"
   homepage "https://github.com/studentiz/tmptxt"
-  url "https://github.com/studentiz/tmptxt/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "97e4193cf2cc4ea0f0a11c5e6168ed48161d69501fbe08d168ba3d7d36420a64"
-  version "0.1.0"
+  url "https://github.com/studentiz/tmptxt/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "ba0019d2ddad73c574f913d3ba061b4302464bcd8521a2d85197035e1d85746d"
+  version "0.2.0"
   license "Apache-2.0"
 
   depends_on "rust" => :build
