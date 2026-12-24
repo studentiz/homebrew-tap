@@ -1,9 +1,9 @@
 class Tmptxt < Formula
   desc "Minimal auto-saving terminal scratchpad (Rust)"
   homepage "https://github.com/studentiz/tmptxt"
-  url "https://github.com/studentiz/tmptxt/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "ba0019d2ddad73c574f913d3ba061b4302464bcd8521a2d85197035e1d85746d"
-  version "0.2.0"
+  url "https://github.com/studentiz/tmptxt/archive/refs/tags/v0.2.1.tar.gz"
+  sha256 "0ba51a48388b22e0215482068881a3a543a0446c3739813d2ede546dd4a5a1f8"
+  version "0.2.1"
   license "Apache-2.0"
 
   depends_on "rust" => :build
@@ -13,6 +13,6 @@ class Tmptxt < Formula
   end
 
   test do
-    assert_match "tmptxt", shell_output("#{bin}/tmptxt --version")
+    assert_equal "tmptxt #{version}", shell_output("#{bin}/tmptxt --version").strip
   end
 end
